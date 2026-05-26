@@ -20,11 +20,17 @@
       "predictiveBackGestureEnabled": false
     },
     "web": {
-      "output": "static",
+      "output": "single",
       "favicon": "./assets/images/favicon.png"
     },
     "plugins": [
-      "expo-router",
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow Weld Inspector to access your camera to capture weld frames.",
+          "microphonePermission": "Allow Weld Inspector to access your microphone to record scanning audio."
+        }
+      ],
       [
         "expo-splash-screen",
         {
@@ -37,7 +43,7 @@
       ]
     ],
     "experiments": {
-      "typedRoutes": true,
+      "typedRoutes": false,
       "reactCompiler": true
     }
   }
